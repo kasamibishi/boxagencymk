@@ -1,0 +1,33 @@
+{
+  "studio": {
+    "name": "Studio Box",
+    "legalName": null,
+    "phoneDisplay": "075 / 326 - 320",
+    "phoneE164": "+38975326320",
+    "whatsappUrl": "https://wa.me/38975326320",
+    "instagramHandle": "@boxagencymk",
+    "instagramUrl": "https://www.instagram.com/boxagencymk/",
+    "websiteUrl": "https://www.boxagency.mk",
+    "mapUrl": "https://maps.google.com/?q=42.009987%2C21.443010"
+  },
+  "services": [
+    { "id": "dasma", "nameKey": "service.dasma.name", "descriptionKey": "service.dasma.description", "coverId": "cover-dasma" },
+    { "id": "kanagjegje", "nameKey": "service.kanagjegje.name", "descriptionKey": "service.kanagjegje.description", "coverId": "cover-kanagjegje" },
+    { "id": "fejesa", "nameKey": "service.fejesa.name", "descriptionKey": "service.fejesa.description", "coverId": "cover-fejesa" },
+    { "id": "syneti", "nameKey": "service.syneti.name", "descriptionKey": "service.syneti.description", "coverId": "cover-syneti" },
+    { "id": "lovestory", "nameKey": "service.lovestory.name", "descriptionKey": "service.lovestory.description", "coverId": "cover-lovestory" },
+    { "id": "photoshooting", "nameKey": "service.photoshooting.name", "descriptionKey": "service.photoshooting.description", "coverId": "cover-photoshooting" },
+    { "id": "baby", "nameKey": "service.baby.name", "descriptionKey": "service.baby.description", "coverId": "cover-baby" },
+    { "id": "ramadan", "nameKey": "service.ramadan.name", "descriptionKey": "service.ramadan.description", "coverId": "cover-ramadan" }
+  ],
+  "addons": [
+    { "id": "bride-pickup", "nameKey": "addon.bride-pickup.name", "price": null },
+    { "id": "photoshoot", "nameKey": "addon.photoshoot.name", "price": { "eur": 200, "mkd": 12300 } },
+    { "id": "drone", "nameKey": "addon.drone.name", "price": { "eur": 200, "mkd": 12300 } }
+  ],
+  "packages": [
+    { "id": "offer-1", "nameKey": "package.offer-1.name", "contentsKey": "package.offer-1.contents", "price": null },
+    { "id": "offer-2", "nameKey": "package.offer-2.name", "contentsKey": "package.offer-2.contents", "price": null },
+    { "id": "offer-3", "nameKey": "package.offer-3.name", "contentsKey": "package.offer-3.contents", "price": null }
+  ]
+}

@@ -1,0 +1,9 @@
+# Client photos: kept local until publishing consent is confirmed
+assets/photos/
+assets/instagram/
+
+# Local tooling and secrets
+.impeccable/
+.studio-box-instagram-token
+.env*
+*.tmp

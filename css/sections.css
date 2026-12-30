@@ -1,0 +1,668 @@
+/* 3A: header */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  border-bottom: var(--border-width) solid var(--border-hairline);
+  background: var(--bg);
+}
+
+.site-header__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+}
+
+.wordmark {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  margin-right: auto;
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.header-cta {
+  padding-inline: var(--space-2);
+}
+
+.header-cta__label {
+  display: none;
+}
+
+.menu-toggle {
+  width: var(--target-min);
+  padding: 0;
+}
+
+/* Reset the browser's popover box; layout depends on width and support, below. */
+.site-nav {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+}
+
+/* No popover support: the links are a plain row under the bar. */
+@supports not selector(:popover-open) {
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    order: 1;
+    width: 100%;
+  }
+}
+
+/* Below 1024px the links live in a popover under the header. */
+@supports selector(:popover-open) {
+  @media (max-width: 1023.98px) {
+    .site-nav {
+      position: fixed;
+      inset: var(--header-height) 0 auto;
+      width: 100%;
+      max-height: calc(100dvh - var(--header-height));
+      overflow-y: auto;
+      padding: var(--space-2) max(var(--gutter), env(safe-area-inset-right)) var(--space-4) max(var(--gutter), env(safe-area-inset-left));
+      border-bottom: var(--border-width) solid var(--border-hairline);
+      background: var(--surface);
+    }
+
+    .site-nav:popover-open {
+      display: grid;
+      gap: var(--space-2);
+    }
+  }
+}
+
+.site-nav a {
+  justify-content: flex-start;
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* Under 360px one row has no room for it; the hero, the bottom bar and the footer all offer WhatsApp. */
+@media (max-width: 359.98px) {
+  .header-cta {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .lang button[aria-pressed="true"] {
+    forced-color-adjust: none;
+    border-color: Highlight;
+    background: Highlight;
+    color: HighlightText;
+  }
+}
+
+@media (min-width: 768px) {
+  .wordmark {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--fs-h3);
+  }
+
+  .header-cta {
+    padding-inline: var(--space-4);
+  }
+
+  .header-cta__label {
+    display: inline;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-header__bar {
+    flex-wrap: nowrap;
+    gap: var(--space-5);
+  }
+
+  .site-nav {
+    display: flex;
+    gap: var(--space-5);
+    position: static;
+    inset: auto;
+    order: 0;
+    width: auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+/* 3A: hero */
+
+.hero {
+  overflow: hidden;
+  padding-block: var(--space-7);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+}
+
+.hero__grid > .stack {
+  container-type: inline-size;
+}
+
+.hero h1 {
+  hyphens: none; /* every word fits at normal text size; recheck if hero.title changes */
+  text-transform: uppercase;
+}
+
+/* Large text in a narrow column: break at the soft hyphens written into the headline,
+   and fill each line instead of balancing into early breaks. */
+@container (max-width: 17rem) {
+  .hero h1 {
+    hyphens: manual;
+    text-wrap: wrap;
+  }
+}
+
+.hero__lead {
+  max-width: 40ch;
+  color: var(--text-secondary);
+  font-size: var(--fs-lead);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.hero__actions .btn {
+  flex: 1 1 auto;
+}
+
+/* Rows are sized from the sheet so they run past the screen edge at every width. */
+.sheet {
+  --frame-height: clamp(9rem, calc((100cqw + var(--space-7)) / 2.3), 24rem);
+  container-type: inline-size;
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+  min-width: 0;
+}
+
+.sheet__row {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.sheet__row + .sheet__row {
+  padding-left: var(--space-7);
+}
+
+.sheet .frame {
+  flex: none;
+  height: var(--frame-height);
+}
+
+.sheet[data-state="error"] .sheet__row,
+.sheet[data-state="empty"] .sheet__row {
+  display: none;
+}
+
+/* The tape from the client's offer posters. */
+.tape {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-5);
+  width: 110%;
+  max-width: none;
+  margin: var(--space-3) 0 0 -5%;
+  padding: var(--space-2) var(--space-5);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--font-display);
+  font-size: var(--fs-lead);
+  font-weight: 800;
+  line-height: var(--lh-subheading);
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+}
+
+/* Narrow phones: a smaller offset keeps the second row's subject on screen. */
+@media (max-width: 399.98px) {
+  .sheet__row + .sheet__row {
+    padding-left: var(--space-5);
+  }
+}
+
+/* Landscape phones: the call to action must fit the first screen. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero {
+    padding-block: var(--space-5);
+  }
+
+  .hero h1 {
+    font-size: var(--fs-h2);
+  }
+
+  .hero .stack > * + * {
+    margin-top: var(--space-3);
+  }
+}
+
+@media (min-width: 640px) {
+  .tape {
+    gap: var(--space-7);
+    margin-top: var(--space-5);
+    font-size: var(--fs-h3);
+  }
+
+  .hero__actions .btn {
+    flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: var(--space-8);
+  }
+
+  .hero__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(4rem, 7vw, 6rem);
+  }
+
+  /* Macedonian has the longest headline word; at this size it fits the column whole. */
+  :lang(mk) .hero h1 {
+    font-size: clamp(4rem, 6vw, 5rem);
+  }
+
+  /* A flatter, lower band clears the photos on wide screens. */
+  .tape {
+    margin-top: var(--space-6);
+    transform: rotate(-2deg);
+  }
+
+  /* Reaches the viewport edge. */
+  .sheet {
+    --frame-height: clamp(16rem, calc((100cqw + var(--space-7)) / 2.3), 22rem);
+    margin-right: calc((min(100vw, var(--container)) - 100vw) / 2 - var(--gutter));
+  }
+}
+
+/* 3B: services, laid out as a contact sheet (two large frames, then smaller ones) */
+
+.section__head {
+  margin-bottom: var(--space-6);
+}
+
+.section__head p {
+  color: var(--text-secondary);
+}
+
+/* Container queries in rem, so the columns follow the visitor's text size as well as the width. */
+.services {
+  container-type: inline-size;
+}
+
+.services__grid {
+  display: grid;
+  /* At most two columns; one when 8rem no longer fits twice. */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(8rem, 42%)), 1fr));
+  gap: var(--space-6) var(--space-3);
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.service:nth-child(-n + 2) {
+  grid-column: 1 / -1;
+}
+
+.service h3 {
+  margin-top: var(--space-1);
+}
+
+.service__description {
+  color: var(--text-secondary);
+}
+
+.service__ask {
+  margin-top: auto;
+}
+
+.service:nth-child(-n + 2) .service__ask {
+  align-self: flex-start;
+}
+
+/* Grease-pencil mark on the frame whose trigger is hovered or focused. */
+.service:has(.service__ask:hover) .frame,
+.service:focus-within .frame {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: var(--focus-width);
+}
+
+@container (min-width: 40rem) {
+  .services__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--space-7) var(--space-5);
+  }
+
+  .service {
+    grid-column: span 2;
+  }
+
+  .service:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+
+  .service:nth-child(-n + 2) h3 {
+    font-size: var(--fs-h3-large);
+  }
+
+  .service__ask {
+    align-self: flex-start;
+  }
+}
+
+/* 3C: portfolio */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.filters button {
+  border-width: var(--focus-width);
+  font-weight: 600;
+}
+
+.filters button[aria-pressed="true"] {
+  border-color: var(--accent);
+}
+
+/* Columns keep every frame at its own ratio with no holes. Item padding leaves room for the mark. */
+/* Column widths in rem: fewer columns when the visitor enlarges text. */
+.gallery {
+  columns: 8rem 2;
+  column-gap: var(--space-1);
+  margin-inline: calc(-1 * var(--space-1));
+}
+
+.gallery[data-filter="video"] {
+  columns: 1;
+}
+
+.gallery li {
+  break-inside: avoid;
+  padding: var(--space-1);
+}
+
+.shot {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-1);
+  width: 100%;
+  padding: 0;
+  border: 0;
+  text-align: left;
+}
+
+.shot:focus-visible {
+  outline: none; /* the mark goes on the frame */
+}
+
+.shot:hover .frame,
+.shot:focus-visible .frame {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: var(--focus-width);
+}
+
+.shot__caption {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text-secondary);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+}
+
+.shot__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.shot__play {
+  flex: none;
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    columns: 12rem 3;
+  }
+
+  .gallery[data-filter="video"] {
+    columns: 16rem 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery {
+    columns: 14rem 4;
+  }
+}
+
+/* 3D: inquiry builder */
+
+.inquiry__form,
+.inquiry__skeleton {
+  display: none;
+}
+
+.inquiry[data-state="ready"] .inquiry__form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+/* The skeleton mirrors the form's columns so the page does not jump when data arrives. */
+.inquiry[data-state="loading"] .inquiry__skeleton {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.bar--choice {
+  height: calc(var(--space-8) + var(--space-5));
+}
+
+.bar--panel {
+  height: calc(4 * var(--space-8));
+}
+
+.inquiry__fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.inquiry__preview {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: var(--space-4);
+  border-radius: var(--radius-3);
+  background: var(--surface);
+}
+
+.inquiry__message {
+  padding: var(--space-3);
+  border-radius: var(--radius-1);
+  background: var(--bg);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.inquiry__note {
+  color: var(--text-muted);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+}
+
+@media (min-width: 640px) {
+  .field-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .inquiry[data-state="ready"] .inquiry__form,
+  .inquiry[data-state="loading"] .inquiry__skeleton {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--space-7);
+  }
+
+  .inquiry__preview {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+    align-self: start;
+  }
+
+  .inquiry__preview.is-tall {
+    position: static;
+  }
+}
+
+/* 3E: footer and mobile WhatsApp bar */
+
+.site-footer {
+  padding-block: var(--space-8) calc(var(--space-5) + env(safe-area-inset-bottom));
+  border-top: var(--border-width) solid var(--border-hairline);
+  background: var(--surface);
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-7);
+}
+
+.site-footer__tagline {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: var(--lh-subheading);
+}
+
+.contact-list {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.contact-list a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+  width: 100%;
+  padding-block: var(--space-2);
+  border-bottom: var(--border-width) solid var(--border-hairline);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-list a span:first-child {
+  color: var(--text-secondary);
+}
+
+.contact-list a span:last-child {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.site-footer__legal {
+  margin-top: var(--space-7);
+  color: var(--text-muted);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+}
+
+/* Hidden until the script says no other WhatsApp action is on screen. */
+.action-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 5;
+  padding: var(--space-2) max(var(--gutter), env(safe-area-inset-right)) calc(var(--space-2) + env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+  border-top: var(--border-width) solid var(--border-hairline);
+  background: var(--bg);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition:
+    transform var(--duration) var(--ease),
+    visibility 0s linear var(--duration);
+}
+
+.action-bar.is-shown {
+  visibility: visible;
+  transform: none;
+  transition: transform var(--duration) var(--ease);
+}
+
+.action-bar .btn {
+  width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  html {
+    scroll-padding-bottom: calc(var(--bar-height) + var(--space-4)); /* keeps focus clear of the bar */
+  }
+}
+
+@media (min-width: 768px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .action-bar {
+    display: none;
+  }
+}

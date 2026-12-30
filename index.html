@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0D10">
+  <title data-i18n="meta.title">Studio Box | Fotografi dhe videografi</title>
+  <meta name="description" content="Studio Box: fotografi dhe videografi për dasma, fejesa, syneti dhe evente në Maqedoni të Veriut." data-i18n-attr="content:meta.description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Fira+Sans+Extra+Condensed:wght@700;800&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <script type="module" src="js/main.js"></script>
+  <noscript><style>.sheet { display: none; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Kalo te përmbajtja</a>
+
+  <div class="status" id="data-status" role="alert" hidden>
+    <div class="container">
+      <p>Përmbajtja nuk u ngarkua. / Содржината не се вчита. / Content failed to load.</p>
+      <button type="button">Provo përsëri</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__bar">
+      <a class="wordmark" href="#main" aria-label="Studio Box, ballina" data-i18n-attr="aria-label:a11y.home"><span>Studio</span> <span>Box</span></a>
+
+      <nav class="site-nav" id="site-nav" popover aria-label="Navigimi kryesor" data-i18n-attr="aria-label:a11y.mainNav">
+        <a href="#services" data-i18n="nav.services">Shërbimet</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Portofoli</a>
+        <a href="#offers" data-i18n="nav.offers">Ofertat</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakti</a>
+      </nav>
+
+      <div class="lang" role="group" aria-label="Zgjidh gjuhën" data-i18n-attr="aria-label:a11y.language">
+        <button type="button" data-lang="sq" lang="sq" aria-label="SQ, Shqip" aria-pressed="true">SQ</button>
+        <button type="button" data-lang="mk" lang="mk" aria-label="MK, Македонски" aria-pressed="false">MK</button>
+        <button type="button" data-lang="en" lang="en" aria-label="EN, English" aria-pressed="false">EN</button>
+      </div>
+
+      <a class="btn btn--primary header-cta" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-wa="" aria-label="Shkruaj në WhatsApp" data-i18n-attr="aria-label:cta.whatsapp">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+        <span class="header-cta__label" data-i18n="cta.whatsappShort">WhatsApp</span>
+      </a>
+
+      <button type="button" class="menu-toggle" popovertarget="site-nav" aria-label="Hap menynë" data-i18n-attr="aria-label:a11y.openMenu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="stack">
+          <h1 id="hero-title" data-i18n="hero.title">Mo&shy;men&shy;tet tuaja, në foto dhe video</h1>
+          <p class="hero__lead" data-i18n="hero.lead">Dasma, fejesa, syneti dhe më shumë. Zgjidhni eventin dhe na shkruani në WhatsApp.</p>
+          <div class="hero__actions" data-hides-bar>
+            <a class="btn btn--primary" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-wa="" data-i18n="cta.whatsapp">Shkruaj në WhatsApp</a>
+            <a class="btn" href="#portfolio" data-i18n="cta.portfolio">Shiko punët</a>
+          </div>
+        </div>
+
+        <div class="sheet" id="hero-sheet" data-state="loading" aria-busy="true">
+          <div class="sheet__row">
+            <div class="frame frame--slot frame--skeleton" style="aspect-ratio: 4/5"></div>
+            <div class="frame frame--slot frame--skeleton" style="aspect-ratio: 3/2"></div>
+          </div>
+          <div class="sheet__row">
+            <div class="frame frame--slot frame--skeleton" style="aspect-ratio: 4/5"></div>
+            <div class="frame frame--slot frame--skeleton" style="aspect-ratio: 3/2"></div>
+          </div>
+          <div class="state-message" role="status" hidden>
+            <p data-i18n="common.error">Përmbajtja nuk u ngarkua.</p>
+            <button type="button" data-retry data-i18n="common.retry">Provo përsëri</button>
+            <a class="btn" href="#portfolio" data-empty-action data-i18n="cta.portfolio">Shiko punët</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="tape" lang="en"><span data-i18n="brand.taglineVideos">Enjoy Your Videos</span> <span data-i18n="brand.taglineBox">All in one BOX</span></p>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head stack">
+          <h2 id="services-title" data-i18n="services.title">Shërbimet</h2>
+          <p data-i18n="services.lead">Zgjidhni eventin dhe mesazhi për WhatsApp plotësohet vetë.</p>
+        </div>
+
+        <div class="services" id="services-list" data-state="loading" aria-busy="true">
+          <ul class="services__grid"></ul>
+          <div class="state-message" role="status" hidden>
+            <p data-i18n="common.error">Përmbajtja nuk u ngarkua.</p>
+            <button type="button" data-retry data-i18n="common.retry">Provo përsëri</button>
+            <a class="btn" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-empty-action data-wa="" data-i18n="cta.whatsapp">Shkruaj në WhatsApp</a>
+          </div>
+          <noscript>
+            <p>Dasma, Kanagjegje, Fejesa, Syneti, Love Story, PhotoShooting, Foto për bebe, Ramazan dhe evente.</p>
+          </noscript>
+
+          <template data-template="entry">
+            <li class="service">
+              <h3></h3>
+              <p class="service__description"></p>
+              <a class="btn service__ask" href="https://wa.me/38975326320" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+                <span></span>
+              </a>
+            </li>
+          </template>
+          <template data-template="skeleton">
+            <li class="service" aria-hidden="true">
+              <div class="frame frame--skeleton" style="aspect-ratio: 3/2"></div>
+              <div class="bar frame--skeleton"></div>
+              <div class="bar bar--short frame--skeleton"></div>
+              <div class="bar bar--button frame--skeleton"></div>
+            </li>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section__head stack">
+          <h2 id="portfolio-title" data-i18n="portfolio.title">Portofoli</h2>
+          <p data-i18n="portfolio.lead">Foto dhe video sipas llojit të eventit.</p>
+        </div>
+
+        <div class="portfolio" id="gallery" data-state="loading" aria-busy="true">
+          <div class="filters" role="group" aria-label="Filtro portofolin" data-i18n-attr="aria-label:portfolio.filterLabel">
+            <button type="button" data-filter="all" aria-pressed="true" disabled data-i18n="portfolio.filter.all">Të gjitha</button>
+            <button type="button" data-filter="photo" aria-pressed="false" disabled data-i18n="portfolio.filter.photo">Foto</button>
+            <button type="button" data-filter="video" aria-pressed="false" disabled data-i18n="portfolio.filter.video">Video</button>
+          </div>
+          <ul class="gallery" data-filter="all"></ul>
+          <div class="state-message" role="status" hidden>
+            <p data-i18n="portfolio.error">Portofoli nuk u ngarkua.</p>
+            <button type="button" data-retry data-i18n="common.retry">Provo përsëri</button>
+            <button type="button" data-empty-action data-show-all data-i18n="portfolio.showAll">Shiko të gjitha</button>
+            <a class="btn" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-empty-action data-wa="" data-i18n="cta.whatsapp">Shkruaj në WhatsApp</a>
+          </div>
+          <noscript>
+            <p><a href="https://www.instagram.com/boxagencymk/" target="_blank" rel="noopener">Instagram @boxagencymk</a></p>
+          </noscript>
+
+          <template data-template="shot">
+            <li>
+              <button type="button" class="shot">
+                <span class="shot__caption">
+                  <svg class="icon shot__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+                  <span class="shot__name"></span>
+                </span>
+              </button>
+            </li>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="offers" aria-labelledby="offers-title" data-hides-bar>
+      <div class="container">
+        <div class="section__head stack">
+          <h2 id="offers-title" data-i18n="offers.title">Ofertat 2026</h2>
+          <p data-i18n="offers.lead">Çmimet e paketave 2026 i merrni sipas kërkesës. Zgjidhni çfarë ju duhet dhe mesazhi përgatitet vetë.</p>
+        </div>
+
+        <div class="inquiry" id="inquiry">
+          <form class="inquiry__form" novalidate aria-label="Përgatitni mesazhin" data-i18n-attr="aria-label:builder.title">
+            <div class="inquiry__fields">
+              <div class="field">
+                <label for="inquiry-category" data-i18n="builder.category">Lloji i eventit</label>
+                <select id="inquiry-category" name="category" required aria-describedby="inquiry-category-error">
+                  <option value="" data-i18n="builder.categoryPlaceholder">Zgjidhni eventin</option>
+                </select>
+                <p class="field__error" id="inquiry-category-error" data-error="category" role="alert" hidden></p>
+              </div>
+
+              <fieldset data-group="packages">
+                <legend data-i18n="builder.package">Paketa (opsionale)</legend>
+                <div class="choices" data-list="packages"></div>
+              </fieldset>
+
+              <fieldset data-group="addons">
+                <legend data-i18n="builder.addons">Oferta shtesë (opsionale)</legend>
+                <div class="choices" data-list="addons"></div>
+              </fieldset>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="inquiry-date" data-i18n="builder.date">Data (opsionale)</label>
+                  <input id="inquiry-date" name="date" type="date" aria-describedby="inquiry-date-error">
+                  <p class="field__error" id="inquiry-date-error" data-error="date" role="alert" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="inquiry-city" data-i18n="builder.city">Qyteti (opsional)</label>
+                  <input id="inquiry-city" name="city" type="text" autocomplete="address-level2" aria-describedby="inquiry-city-error">
+                  <p class="field__error" id="inquiry-city-error" data-error="city" role="alert" hidden></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="inquiry__preview">
+              <h3 data-i18n="builder.preview">Parapamja e mesazhit</h3>
+              <p class="inquiry__message" data-preview></p>
+              <a class="btn btn--primary" data-send href="https://wa.me/38975326320" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+                <span data-i18n="builder.send">Vazhdo në WhatsApp</span>
+              </a>
+              <p class="inquiry__note" data-i18n="builder.note">Mesazhi dërgohet vetëm kur ta dërgoni ju në WhatsApp.</p>
+            </div>
+          </form>
+
+          <div class="inquiry__skeleton" aria-hidden="true">
+            <div class="inquiry__fields">
+              <div class="field">
+                <div class="bar bar--short frame--skeleton"></div>
+                <div class="bar bar--button frame--skeleton"></div>
+              </div>
+              <div class="choices">
+                <div class="bar bar--choice frame--skeleton"></div>
+                <div class="bar bar--choice frame--skeleton"></div>
+                <div class="bar bar--choice frame--skeleton"></div>
+                <div class="bar bar--choice frame--skeleton"></div>
+              </div>
+              <div class="choices">
+                <div class="bar bar--choice frame--skeleton"></div>
+                <div class="bar bar--choice frame--skeleton"></div>
+                <div class="bar bar--choice frame--skeleton"></div>
+              </div>
+              <div class="field-row">
+                <div class="bar bar--button frame--skeleton"></div>
+                <div class="bar bar--button frame--skeleton"></div>
+              </div>
+            </div>
+            <div class="bar bar--panel frame--skeleton"></div>
+          </div>
+
+          <div class="state-message" role="status" hidden>
+            <p data-i18n="common.error">Përmbajtja nuk u ngarkua.</p>
+            <button type="button" data-retry data-i18n="common.retry">Provo përsëri</button>
+            <a class="btn" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-empty-action data-wa="" data-i18n="cta.whatsapp">Shkruaj në WhatsApp</a>
+          </div>
+
+          <noscript>
+            <p><a href="https://wa.me/38975326320" target="_blank" rel="noopener">WhatsApp 075 / 326 - 320</a></p>
+          </noscript>
+
+          <template data-template="choice">
+            <label class="choice">
+              <input class="choice__input" type="checkbox">
+              <span class="choice__text">
+                <span class="choice__name"></span>
+                <span class="choice__detail"></span>
+              </span>
+              <span class="choice__price"></span>
+            </label>
+          </template>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Pamje e zmadhuar" data-i18n-attr="aria-label:lightbox.label">
+    <div class="lightbox__panel">
+      <div class="lightbox__bar">
+        <p aria-live="polite" aria-atomic="true"><strong data-title></strong> <span data-counter></span></p>
+        <button type="button" data-close aria-label="Mbyll" data-i18n-attr="aria-label:lightbox.close">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__stage"></div>
+      <div class="lightbox__controls">
+        <button type="button" data-previous aria-label="E mëparshmja" data-i18n-attr="aria-label:lightbox.previous">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <a class="btn btn--primary" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-wa="">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+          <span data-i18n="cta.askWhatsapp">Pyet në WhatsApp</span>
+        </a>
+        <button type="button" data-next aria-label="Tjetra" data-i18n-attr="aria-label:lightbox.next">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer" id="contact" data-hides-bar>
+    <div class="container site-footer__grid">
+      <div class="stack">
+        <h2 data-i18n="nav.contact">Kontakti</h2>
+        <p class="site-footer__tagline" lang="en" data-i18n="brand.taglineBox">All in one BOX</p>
+        <p data-i18n="footer.about">Fotografi dhe videografi në Maqedoni të Veriut.</p>
+        <a class="btn btn--primary" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-wa="">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+          <span data-i18n="cta.whatsapp">Shkruaj në WhatsApp</span>
+        </a>
+      </div>
+
+      <ul class="contact-list">
+        <li>
+          <a href="tel:+38975326320" data-contact="phone">
+            <span data-i18n="footer.phone">Telefoni</span>
+            <span data-value>075 / 326 - 320</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/boxagencymk/" target="_blank" rel="noopener" data-contact="instagram">
+            <span data-i18n="footer.instagram">Instagram</span>
+            <span data-value>@boxagencymk</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.boxagency.mk" target="_blank" rel="noopener" data-contact="website">
+            <span data-i18n="footer.website">Ueb-faqja</span>
+            <span data-value>www.boxagency.mk</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://maps.google.com/?q=42.009987%2C21.443010" target="_blank" rel="noopener" data-contact="map">
+            <span data-i18n="footer.location">Vendndodhja</span>
+            <span data-i18n="footer.openMap">Hap hartën</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="container">
+      <p class="site-footer__legal">© <span data-year>2026</span> Studio Box. <span data-i18n="footer.rights">Të gjitha të drejtat e rezervuara.</span></p>
+    </div>
+  </footer>
+
+  <aside class="action-bar" aria-label="WhatsApp">
+    <a class="btn btn--primary" href="https://wa.me/38975326320" target="_blank" rel="noopener" data-wa="">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.9A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2z"/></svg>
+      <span data-i18n="cta.whatsapp">Shkruaj në WhatsApp</span>
+    </a>
+  </aside>
+</body>
+</html>

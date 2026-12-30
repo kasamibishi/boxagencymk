@@ -1,0 +1,16 @@
+{
+  "posts": [
+    { "id": "17900000000000001", "media_type": "IMAGE", "caption": "Invented sample post #web #fejesa", "timestamp": "2027-01-10T12:00:00+0000", "media_url": "sample:photo.jpg" },
+    { "id": "17900000000000002", "media_type": "CAROUSEL_ALBUM", "caption": "Invented sample carousel #Web #Dasma", "timestamp": "2027-01-08T12:00:00+0000" },
+    { "id": "17900000000000003", "media_type": "VIDEO", "caption": "Invented sample reel #web #свадба", "timestamp": "2027-01-05T12:00:00+0000", "media_url": "sample:video.mp4", "thumbnail_url": "sample:poster.jpg" },
+    { "id": "17900000000000004", "media_type": "VIDEO", "caption": "Reel with licensed music, so no file #web #fejesa", "timestamp": "2027-01-04T12:00:00+0000", "thumbnail_url": "sample:poster.jpg" },
+    { "id": "17900000000000005", "media_type": "IMAGE", "caption": "Not opted in #dasma", "timestamp": "2027-01-03T12:00:00+0000", "media_url": "sample:photo.jpg" },
+    { "id": "17900000000000006", "media_type": "IMAGE", "caption": "Opted in without an event tag #web", "timestamp": "2027-01-02T12:00:00+0000", "media_url": "sample:photo.jpg" }
+  ],
+  "children": {
+    "17900000000000002": [
+      { "id": "17900000000000021", "media_type": "IMAGE", "media_url": "sample:photo.jpg" },
+      { "id": "17900000000000022", "media_type": "IMAGE", "media_url": "sample:slide.jpg" }
+    ]
+  }
+}

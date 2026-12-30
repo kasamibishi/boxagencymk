@@ -1,0 +1,16 @@
+{
+  "apiVersion": "v27.0",
+  "optInTag": "web",
+  "maxItems": 40,
+  "maxPerPost": 4,
+  "categories": {
+    "dasma": ["dasma", "dasem", "wedding", "свадба"],
+    "kanagjegje": ["kanagjegje", "henna", "кна"],
+    "fejesa": ["fejesa", "engagement", "свршувачка"],
+    "syneti": ["syneti", "synetia", "сунет"],
+    "lovestory": ["lovestory"],
+    "photoshooting": ["photoshooting", "photoshoot", "фотосесија"],
+    "baby": ["baby", "bebe", "бебе"],
+    "ramadan": ["ramadan", "ramazan", "рамазан", "event"]
+  }
+}

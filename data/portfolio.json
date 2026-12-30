@@ -1,0 +1,39 @@
+{
+  "hero": [
+    { "id": "hero-1", "category": "baby", "ratio": "4/5", "src": "assets/photos/boss-1.jpg", "srcset": "assets/photos/boss-1-600.jpg 600w, assets/photos/boss-1.jpg 1188w", "altKey": "photo.boss-1.alt", "slot": "[REPLACE_ASSET: hero_01_wedding_portrait.jpg]" },
+    { "id": "hero-2", "category": "photoshooting", "ratio": "3/2", "src": "assets/photos/boss-3.jpg", "srcset": "assets/photos/boss-3-800.jpg 800w, assets/photos/boss-3.jpg 1600w", "altKey": "photo.boss-3.alt", "slot": "[REPLACE_ASSET: hero_02_lovestory_landscape.jpg]" },
+    { "id": "hero-3", "category": "photoshooting", "ratio": "4/5", "src": "assets/photos/boss-2.jpg", "srcset": "assets/photos/boss-2-600.jpg 600w, assets/photos/boss-2.jpg 1188w", "altKey": "photo.boss-2.alt", "slot": "[REPLACE_ASSET: hero_03_engagement_portrait.jpg]", "focus": "50% 70%" },
+    { "id": "hero-4", "category": "baby", "ratio": "3/2", "src": "assets/photos/tooth-1.jpg", "srcset": "assets/photos/tooth-1-600.jpg 600w, assets/photos/tooth-1.jpg 1200w", "altKey": "photo.tooth-1.alt", "slot": "[REPLACE_ASSET: hero_04_studio_gear_in_action.jpg]", "focus": "50% 70%" }
+  ],
+  "covers": [
+    { "id": "cover-dasma", "category": "dasma", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_dasma.jpg]" },
+    { "id": "cover-kanagjegje", "category": "kanagjegje", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_kanagjegje.jpg]" },
+    { "id": "cover-fejesa", "category": "fejesa", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_fejesa.jpg]" },
+    { "id": "cover-syneti", "category": "syneti", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_syneti.jpg]" },
+    { "id": "cover-lovestory", "category": "lovestory", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_lovestory.jpg]" },
+    { "id": "cover-photoshooting", "category": "photoshooting", "ratio": "3/2", "src": "assets/photos/boss-2.jpg", "srcset": "assets/photos/boss-2-600.jpg 600w, assets/photos/boss-2.jpg 1188w", "slot": "[REPLACE_ASSET: cover_photoshooting.jpg]", "focus": "50% 65%" },
+    { "id": "cover-baby", "category": "baby", "ratio": "3/2", "src": "assets/photos/birthday-2.jpg", "srcset": "assets/photos/birthday-2-600.jpg 600w, assets/photos/birthday-2.jpg 1200w", "slot": "[REPLACE_ASSET: cover_baby.jpg]", "focus": "50% 45%" },
+    { "id": "cover-ramadan", "category": "ramadan", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: cover_ramadan.jpg]" }
+  ],
+  "items": [
+    { "id": "photo-photoshooting", "type": "photo", "category": "photoshooting", "ratio": "3/2", "src": "assets/photos/boss-3.jpg", "srcset": "assets/photos/boss-3-800.jpg 800w, assets/photos/boss-3.jpg 1600w", "altKey": "photo.boss-3.alt", "slot": "[REPLACE_ASSET: portfolio_photoshooting_01.jpg]" },
+    { "id": "photo-baby", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/birthday-1.jpg", "srcset": "assets/photos/birthday-1-600.jpg 600w, assets/photos/birthday-1.jpg 1200w", "altKey": "photo.birthday-1.alt", "slot": "[REPLACE_ASSET: portfolio_baby_01.jpg]" },
+    { "id": "photo-baby-2", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/tooth-3.jpg", "srcset": "assets/photos/tooth-3-600.jpg 600w, assets/photos/tooth-3.jpg 1200w", "altKey": "photo.tooth-3.alt" },
+    { "id": "photo-photoshooting-2", "type": "photo", "category": "photoshooting", "ratio": "4/5", "src": "assets/photos/boss-2.jpg", "srcset": "assets/photos/boss-2-600.jpg 600w, assets/photos/boss-2.jpg 1188w", "altKey": "photo.boss-2.alt" },
+    { "id": "photo-baby-3", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/birthday-2.jpg", "srcset": "assets/photos/birthday-2-600.jpg 600w, assets/photos/birthday-2.jpg 1200w", "altKey": "photo.birthday-2.alt" },
+    { "id": "photo-baby-4", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/tooth-1.jpg", "srcset": "assets/photos/tooth-1-600.jpg 600w, assets/photos/tooth-1.jpg 1200w", "altKey": "photo.tooth-1.alt" },
+    { "id": "photo-photoshooting-3", "type": "photo", "category": "photoshooting", "ratio": "4/5", "src": "assets/photos/boss-1.jpg", "srcset": "assets/photos/boss-1-600.jpg 600w, assets/photos/boss-1.jpg 1188w", "altKey": "photo.boss-1.alt" },
+    { "id": "photo-baby-5", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/birthday-3.jpg", "srcset": "assets/photos/birthday-3-600.jpg 600w, assets/photos/birthday-3.jpg 1200w", "altKey": "photo.birthday-3.alt" },
+    { "id": "photo-baby-6", "type": "photo", "category": "baby", "ratio": "4/5", "src": "assets/photos/tooth-2.jpg", "srcset": "assets/photos/tooth-2-600.jpg 600w, assets/photos/tooth-2.jpg 1200w", "altKey": "photo.tooth-2.alt" },
+    { "id": "photo-dasma", "type": "photo", "category": "dasma", "ratio": "4/5", "src": null, "slot": "[REPLACE_ASSET: portfolio_dasma_01.jpg]" },
+    { "id": "video-dasma", "type": "video", "category": "dasma", "ratio": "16/9", "src": null, "poster": null, "slot": "[REPLACE_ASSET: reel_dasma_01.mp4]" },
+    { "id": "photo-kanagjegje", "type": "photo", "category": "kanagjegje", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: portfolio_kanagjegje_01.jpg]" },
+    { "id": "video-kanagjegje", "type": "video", "category": "kanagjegje", "ratio": "16/9", "src": null, "poster": null, "slot": "[REPLACE_ASSET: reel_kanagjegje_01.mp4]" },
+    { "id": "photo-fejesa", "type": "photo", "category": "fejesa", "ratio": "4/5", "src": null, "slot": "[REPLACE_ASSET: portfolio_fejesa_01.jpg]" },
+    { "id": "video-fejesa", "type": "video", "category": "fejesa", "ratio": "16/9", "src": null, "poster": null, "slot": "[REPLACE_ASSET: reel_fejesa_01.mp4]" },
+    { "id": "photo-syneti", "type": "photo", "category": "syneti", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: portfolio_syneti_01.jpg]" },
+    { "id": "photo-lovestory", "type": "photo", "category": "lovestory", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: portfolio_lovestory_01.jpg]" },
+    { "id": "video-lovestory", "type": "video", "category": "lovestory", "ratio": "16/9", "src": null, "poster": null, "slot": "[REPLACE_ASSET: reel_lovestory_01.mp4]" },
+    { "id": "photo-ramadan", "type": "photo", "category": "ramadan", "ratio": "3/2", "src": null, "slot": "[REPLACE_ASSET: portfolio_ramadan_01.jpg]" }
+  ]
+}

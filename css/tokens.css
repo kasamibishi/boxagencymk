@@ -1,0 +1,71 @@
+/* Source of truth: DESIGN.md. Contrast ratios are documented there. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0B0D10;
+  --surface: #14171C;
+  --surface-elevated: #1C2026;
+
+  --text: #F3F1EC;
+  --text-secondary: #B4BAC4;
+  --text-muted: #939AA6;
+
+  --accent: #F2C21A;
+  --accent-hover: #FFD23F;
+  --accent-active: #D9AC0F;
+  --on-accent: #0B0D10; /* the only ink allowed on yellow */
+  --danger: #FF8F80;
+  --scrim: rgba(11, 13, 16, 0.92);
+
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-control: #737B88;
+
+  --font-display: "Fira Sans Extra Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Golos Text", system-ui, sans-serif;
+
+  --fs-display: clamp(3rem, 11vw, 6rem);
+  --fs-h2: clamp(2.25rem, 6vw, 4rem);
+  --fs-h3: 1.5rem;
+  --fs-h3-large: 2rem;
+  --fs-lead: 1.125rem;
+  --fs-body: 1rem;
+  --fs-meta: 0.875rem;
+
+  --lh-heading: 1.1;
+  --lh-subheading: 1.2;
+  --lh-body: 1.5;
+  --lh-meta: 1.45;
+  --tracking-heading: -0.02em;
+  --measure: 65ch;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-1: 4px;
+  --radius-2: 8px;
+  --radius-3: 12px;
+  --radius-4: 16px;
+
+  --target-min: 44px;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --header-height: calc(var(--target-min) + var(--space-4) + var(--border-width));
+  --bar-height: calc(var(--target-min) + var(--space-4) + var(--border-width));
+  --container: 1200px;
+  --gutter: var(--space-4);
+
+  --duration: 180ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--space-6);
+  }
+}
