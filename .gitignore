@@ -1,5 +1,4 @@
-# Client photos: kept local until publishing consent is confirmed
-assets/photos/
+# Synced client media: confirm consent before publishing
 assets/instagram/
 
 # Local tooling and secrets

@@ -2,7 +2,7 @@
 
 ## Blocks launch
 
-- [ ] **Consent for the photos now on the site** (`assets/photos/`, taken from the client's Instagram): parents of every child shown, especially the birthday shoot (`birthday-*.jpg`, another family's child, name on the cake); the two adults in `boss-2.jpg`
+- [x] Consent for the photos in `assets/photos/`: confirmed as obtained by the site developer on 2026-12-30 (keep the written consents on file)
 - [ ] Original files to replace those web copies
 - [ ] Wedding, henna night, engagement, circumcision, Love Story and Ramadan photos: none are visible on Instagram without logging in
 
